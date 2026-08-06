@@ -1,0 +1,93 @@
+[
+  {
+    "path": "assets/certificates/Cybersecurity Career Starter Certification (CCSC).pdf",
+    "caption": "Cybersecurity Career Starter Certification (CCSC)",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Endpoint_Security.pdf",
+    "caption": "Endpoint Security",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Ethical_Hacker.pdf",
+    "caption": "Ethical Hacker",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Ethical_Hacking.pdf",
+    "caption": "Ethical Hacking",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/THM.pdf",
+    "caption": "THM",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/NMAP Mastery.pdf",
+    "caption": "NMAP Mastery",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/WebHack_for_Ethical_Hacking.pdf",
+    "caption": "WebHack For Ethical Hacking",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Web_Hacking_for_Beginners.pdf",
+    "caption": "Web Hacking For Beginners",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/WORKSHOP on CSF.pdf",
+    "caption": "WORKSHOP On CSF",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Java Training (IIT Bombay).pdf",
+    "caption": "Java Training (IIT Bombay)",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Hackathon.pdf",
+    "caption": "Hackathon",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/Tata_Cruible_Prelims_Level1.pdf",
+    "caption": "Tata Cruible Prelims Level1",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  },
+  {
+    "path": "assets/certificates/VAC Python Certificate.pdf",
+    "caption": "VAC Python Certificate",
+    "description": "",
+    "type": "pdf",
+    "thumb": "assets/template/certifications.svg"
+  }
+]

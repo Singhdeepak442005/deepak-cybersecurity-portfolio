@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cybersecurity Researcher focused on Web Application Security, Vulnerability Assessment, Bug Bounty Hunting, and Ethical Hacking.">
+    <meta name="keywords" content="cybersecurity, ethical hacking, portfolio, penetration testing, bug bounty, web application security">
+    <meta name="author" content="Deepak Singh">
+    <meta name="robots" content="index, follow">
+    <meta name="twitter:title" content="Deepak Singh - Cybersecurity Portfolio">
+    <meta name="twitter:description" content="Cybersecurity Researcher focused on Web Application Security, Vulnerability Assessment, Bug Bounty Hunting, and Ethical Hacking.">
+    <meta property="og:title" content="Deepak Singh - Cybersecurity Portfolio">
+    <meta property="og:description" content="Cybersecurity Researcher focused on Web Application Security, Vulnerability Assessment, Bug Bounty Hunting, and Ethical Hacking.">
+    <meta property="og:url" content="index.html">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/template/favicon.ico" type="image/x-icon">
+    <link rel="canonical" href="index.html">
+    <title>Deepak Singh - Cybersecurity Portfolio</title>
+
+    <script src="data.js"></script>
+</head>
+<body>
+    <!-- Boot Overlay -->
+    <div id="booting-overlay"></div>
+
+    <!-- Desktop -->
+    <div class="desktop">
+
+        <!-- Sidebar Icons -->
+        <div class="icons">
+            <div class="icon" id="resume-icon" role="button" tabindex="0" aria-label="Open Resume">
+                <img src="assets/template/resume.svg" alt="Resume">
+                <span>Resume</span>
+            </div>
+            <div class="icon" id="github-icon" role="button" tabindex="0" aria-label="Open GitHub">
+                <img src="assets/template/github.svg" alt="GitHub">
+                <span>GitHub</span>
+            </div>
+            <div class="icon" id="thm-icon" role="button" tabindex="0" aria-label="Open TryHackMe">
+                <img src="assets/template/thm.svg" alt="THM">
+                <span>THM</span>
+            </div>
+            <div class="icon" id="linkedin-icon" role="button" tabindex="0" aria-label="Open LinkedIn">
+                <img src="assets/template/linkedin.svg" alt="LinkedIn">
+                <span>LinkedIn</span>
+            </div>
+        </div>
+
+        <!-- Dock -->
+        <div class="dock" role="toolbar" aria-label="Dock">
+            <div class="icon" id="terminal-icon" role="button" tabindex="0" aria-label="Open Terminal">
+                <img src="assets/template/terminal.svg" alt="Terminal">
+                <span>Terminal</span>
+            </div>
+            <div class="icon" id="folder-icon" role="button" tabindex="0" aria-label="Open Certifications">
+                <img src="assets/template/certifications.svg" alt="Certifications">
+                <span>Certifications</span>
+            </div>
+            <div class="icon" id="projects-icon" role="button" tabindex="0" aria-label="Open Projects">
+                <img src="assets/template/projects.svg" alt="Projects">
+                <span>Projects</span>
+            </div>
+            <div class="icon" id="experience-icon" role="button" tabindex="0" aria-label="Open Experience">
+                <img src="assets/template/exp.svg" alt="Experience">
+                <span>Experience</span>
+            </div>
+            <div class="icon" id="education-icon" role="button" tabindex="0" aria-label="Open Education">
+                <img src="assets/template/education.svg" alt="Education">
+                <span>Education</span>
+            </div>
+            <div class="icon" id="contact-icon" role="button" tabindex="0" aria-label="Open Contact">
+                <img src="assets/template/contact.svg" alt="Contact">
+                <span>contact.sh</span>
+            </div>
+        </div>
+
+        <!-- Terminal Window -->
+        <div class="terminal draggable-window" id="terminal" role="dialog" aria-modal="true" tabindex="-1">
+            <div class="terminal-window">
+                <div class="terminal-header drag-handle">
+                    <div class="button yellow" id="minimize-terminal" title="Minimize"></div>
+                    <div class="button green" id="fullscreen-terminal" title="Fullscreen"></div>
+                    <div class="button red" id="close-terminal" title="Close"></div>
+                    <span class="window-title">Terminal</span>
+                </div>
+                <div class="terminal-prompt">
+                    <span class="prompt-text" id="terminal-prompt-text">┌──(deepak㉿portfolio)-[~]<br>└─$</span>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <!-- Prompts are created dynamically by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Certifications Window -->
+        <div class="certifications-window draggable-window" id="certifications-window" role="dialog" aria-modal="true" tabindex="-1">
+            <div class="window-header drag-handle">
+                <div class="button red close-btn" title="Close"></div>
+                <span class="window-title">Certifications</span>
+                <div class="window-controls">
+                    <div class="button yellow minimize-btn" title="Minimize"></div>
+                    <div class="button green maximize-btn" title="Maximize"></div>
+                </div>
+            </div>
+            <div class="certifications-content">
+                <div class="cert-grid" id="cert-grid"></div>
+            </div>
+        </div>
+
+        <!-- Certificate Lightbox -->
+        <div id="cert-lightbox">
+            <div class="lb-topbar">
+                <span class="lb-filename" id="lb-counter"></span>
+                <button class="lb-close" title="Close (Esc)">&#10005;</button>
+            </div>
+            <div class="lb-stage" id="lb-stage">
+                <button class="lb-arrow lb-prev" id="lb-prev" title="Previous">&#8249;</button>
+                <img id="lightbox-img" src="" alt="">
+                <button class="lb-arrow lb-next" id="lb-next" title="Next">&#8250;</button>
+            </div>
+            <div class="lb-bottom">
+                <div class="lb-toolbar">
+                    <button class="lb-tool-btn" id="lb-btn-prev" title="Previous">&#8592;</button>
+                    <button class="lb-tool-btn" id="lb-btn-next" title="Next">&#8594;</button>
+                    <div class="lb-toolbar-sep"></div>
+                    <div class="lb-dots" id="lb-dots"></div>
+                    <div class="lb-toolbar-sep"></div>
+                    <button class="lb-tool-btn" id="lb-btn-close" title="Close">&#10005;</button>
+                </div>
+                <p id="lightbox-caption"></p>
+            </div>
+        </div>
+
+        <!-- Projects Window -->
+        <div class="projects-window draggable-window window" id="projects-window" role="dialog" aria-modal="true" tabindex="-1">
+            <div class="window-header drag-handle">
+                <div class="button red close-btn" title="Close"></div>
+                <span class="window-title">Projects</span>
+                <div class="window-controls">
+                    <div class="button yellow minimize-btn" title="Minimize"></div>
+                    <div class="button green maximize-btn" title="Maximize"></div>
+                </div>
+            </div>
+            <div class="window-content">
+                <div class="projects-content" id="projects-content"></div>
+            </div>
+        </div>
+
+        <!-- Experience Window -->
+        <div class="projects-window draggable-window window" id="experience-window" role="dialog" aria-modal="true" tabindex="-1">
+            <div class="window-header drag-handle">
+                <div class="button red close-btn" title="Close"></div>
+                <span class="window-title">Experience</span>
+                <div class="window-controls">
+                    <div class="button yellow minimize-btn" title="Minimize"></div>
+                    <div class="button green maximize-btn" title="Maximize"></div>
+                </div>
+            </div>
+            <div class="window-content">
+                <div class="projects-content experience-content" id="experience-content"></div>
+            </div>
+        </div>
+
+        <!-- Education Window -->
+        <div class="projects-window draggable-window" id="education-window" role="dialog" aria-modal="true" tabindex="-1">
+            <div class="window-header drag-handle">
+                <div class="button red close-btn" title="Close"></div>
+                <span class="window-title">Education</span>
+                <div class="window-controls">
+                    <div class="button yellow minimize-btn" title="Minimize"></div>
+                    <div class="button green maximize-btn" title="Maximize"></div>
+                </div>
+            </div>
+            <div class="projects-content experience-content" id="education-content"></div>
+        </div>
+
+        <!-- Contact Window -->
+        <div class="terminal draggable-window" id="contact-window" role="dialog" aria-modal="true" tabindex="-1">
+            <div class="terminal-window">
+                <div class="terminal-header drag-handle">
+                    <div class="button yellow" id="minimize-contact" title="Minimize"></div>
+                    <div class="button green" id="fullscreen-contact" title="Fullscreen"></div>
+                    <div class="button red" id="close-contact" title="Close"></div>
+                    <span class="window-title">Contact</span>
+                </div>
+                <div class="terminal-body" style="font-size:14px; line-height:1.8;">
+                    <pre id="contact-output"></pre>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dynamic Windows Container -->
+        <div id="dynamic-windows"></div>
+
+        <!-- Date/Time -->
+        <div class="date-time" id="date-time" aria-hidden="true"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

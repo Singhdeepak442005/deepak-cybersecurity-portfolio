@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-utils",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate:certs": "node scripts/generate_certificates_manifest.js"
+  }
+}
